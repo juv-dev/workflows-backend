@@ -19,6 +19,10 @@ reviews:
     - "!**/*.lock"
     - "!**/dist/**"
     - "!**/coverage/**"
+    - "!**/.env"
+    - "!**/.env.*"
+    - "!**/*.pem"
+    - "!**/*.key"
   path_instructions:
     - path: ".github/workflows/*.yml"
       instructions: >-
